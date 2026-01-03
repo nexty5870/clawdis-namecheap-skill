@@ -1,6 +1,6 @@
 # 🌐 Clawdis Namecheap Skill
 
-A [Clawdis](https://github.com/anthropics/clawdis) skill for domain registration and management via the Namecheap API.
+A [Clawdis](https://github.com/steipete/clawdis) skill for domain registration and management via the Namecheap API.
 
 ![Demo](demo.jpg)
 *Brainstorm app names → Check availability → Register domain - all in one conversation*
